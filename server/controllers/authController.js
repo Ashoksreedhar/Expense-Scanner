@@ -4,8 +4,8 @@ import { generateToken } from "../utilities/generateToken.js"
 
 const cookiOptions = {
     httpOnly: true,
-    secure: false,
-    sameSite: "lax", 
+    secure: process.env.NODE_ENV==="production",
+    sameSite:process.env.NODE_ENV==="production" ? "none" : "lax"
 }
 
 
