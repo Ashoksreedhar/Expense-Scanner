@@ -69,7 +69,7 @@ const LoginForm = () => {
                     name="email"
                     value={form.email}
                     onChange={handleChange}
-                    placeholder=""
+                    placeholder="Enter your name"
                     className="w-full mt-2 px-4 py-2 rounded-md bg-slate-900 border border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"
                 />
                 {errors.email && (
